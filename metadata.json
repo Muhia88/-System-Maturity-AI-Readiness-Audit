@@ -1,0 +1,6 @@
+{
+  "name": "Infinira System Maturity Audit",
+  "description": "Score your enterprise software architecture in 90 seconds across data integration, workflow automation, security governance, and AI readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
